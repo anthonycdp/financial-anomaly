@@ -1,0 +1,21 @@
+transaction_id,timestamp,account_id,merchant_id,merchant_category,amount,location,is_anomaly,anomaly_type,hour,day_of_week,is_weekend,account_avg_amount,account_std_amount,account_txn_count,amount_zscore,time_since_last,time_since_last_secs
+TXN00000001,2023-01-01 09:15:23,A00001,M0001,grocery,78.45,New York,False,,9,6,1,156.23,89.45,12,-0.87,0 days,0.0
+TXN00000002,2023-01-01 09:45:12,A00002,M0003,restaurant,42.30,Chicago,False,,9,6,1,98.56,45.23,8,-1.24,0 days,0.0
+TXN00000003,2023-01-01 10:22:45,A00003,M0002,online_shopping,156.78,Los Angeles,False,,10,6,1,234.12,167.89,5,-0.46,0 days,0.0
+TXN00000004,2023-01-01 11:05:33,A00001,M0005,gas_station,52.40,New York,False,,11,6,1,156.23,89.45,12,-1.16,0:29:48,1788.0
+TXN00000005,2023-01-01 11:45:00,A00004,M0001,grocery,95.67,Boston,False,,11,6,1,112.34,67.89,15,-0.25,0 days,0.0
+TXN00000006,2023-01-01 12:30:15,A00002,M0006,entertainment,28.50,Chicago,False,,12,6,1,98.56,45.23,8,-1.55,2:45:03,9903.0
+TXN00000007,2023-01-01 13:15:45,A00005,M0003,restaurant,67.89,Phoenix,False,,13,6,1,145.67,78.23,10,-0.99,0 days,0.0
+TXN00000008,2023-01-01 14:00:22,A00003,M0007,utilities,175.00,Los Angeles,False,,14,6,1,234.12,167.89,5,-0.35,3:37:37,13057.0
+TXN00000009,2023-01-01 14:45:33,A00001,M0004,atm_withdrawal,200.00,New York,False,,14,6,1,156.23,89.45,12,0.49,3:40:00,13200.0
+TXN00000010,2023-01-01 15:30:00,A00006,M0001,grocery,45.23,Houston,False,,15,6,1,89.45,56.78,18,-0.78,0 days,0.0
+TXN00000011,2023-01-01 16:15:12,A00007,M0008,subscription,12.99,Dallas,False,,16,6,1,34.56,23.45,22,-0.92,0 days,0.0
+TXN00000012,2023-01-01 17:00:45,A00002,M0002,online_shopping,89.99,Chicago,True,unusual_amount,17,6,1,98.56,45.23,8,-0.19,4:30:30,16230.0
+TXN00000013,2023-01-01 17:45:00,A00008,M0005,gas_station,48.75,San Diego,False,,17,6,1,76.89,45.12,14,-0.63,0 days,0.0
+TXN00000014,2023-01-01 18:30:22,A00004,M0003,restaurant,85.60,Boston,False,,18,6,1,112.34,67.89,15,-0.39,6:45:22,24322.0
+TXN00000015,2023-01-01 19:15:33,A00009,M0001,grocery,112.34,San Jose,False,,19,6,1,134.56,89.12,11,-0.25,0 days,0.0
+TXN00000016,2023-01-01 20:00:00,A00005,M0006,entertainment,45.00,Phoenix,False,,20,6,1,145.67,78.23,10,-1.29,6:44:15,24255.0
+TXN00000017,2023-01-01 20:45:15,A00010,M0009,healthcare,350.00,New York,True,unusual_amount,20,6,1,67.89,45.23,9,6.23,0 days,0.0
+TXN00000018,2023-01-01 21:30:45,A00006,M0003,restaurant,56.78,Houston,False,,21,6,1,89.45,56.78,18,-0.58,6:00:45,21645.0
+TXN00000019,2023-01-01 22:15:00,A00011,M0001,grocery,78.90,Chicago,True,unusual_time,22,6,1,123.45,67.89,7,-0.66,0 days,0.0
+TXN00000020,2023-01-01 23:00:33,A00007,M0008,subscription,14.99,Dallas,False,,23,6,1,34.56,23.45,22,-0.83,6:45:21,24321.0
